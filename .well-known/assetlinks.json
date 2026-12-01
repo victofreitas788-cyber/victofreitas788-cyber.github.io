@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.victofreitas788_cyber.twa",
+    "sha256_cert_fingerprints": ["DC:4B:06:EE:6F:54:3E:ED:70:7D:B8:9E:CD:C7:8D:3F:04:CA:D6:A4:14:D1:28:49:FF:00:C5:71:9C:16:EE:A5"]
+  }
+}]
